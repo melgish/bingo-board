@@ -4,13 +4,13 @@
   interface Props {
     // 5x5 array defaults to cover-all
     game?: any
-    onclick?: () => void;
+    onclick?: () => void
   }
 
   let { game = coverAll, onclick }: Props = $props()
 </script>
 
-<button type="button" onclick={onclick} aria-label="Select Game">
+<button type="button" {onclick} aria-label="Select Game">
   {#each game as row}
     {#each row as col}
       <div class:filled={col}></div>
