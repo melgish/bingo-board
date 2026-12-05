@@ -3,7 +3,7 @@
     disabled?: boolean
     type?: any
     children?: import("svelte").Snippet
-    onclick: () => void;
+    onclick: () => void
   }
 
   let {
@@ -14,7 +14,7 @@
   }: Props = $props()
 </script>
 
-<button onclick={onclick} {type} {disabled}>
+<button {onclick} {type} {disabled}>
   {@render children?.()}
 </button>
 

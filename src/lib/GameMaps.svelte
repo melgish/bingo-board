@@ -21,7 +21,7 @@
 </script>
 
 <div class="games" data-testid="games">
-  <div class={{ "active": normals == active}}>
+  <div class={{ active: normals == active }}>
     <GameMap game={normals[n]} onclick={() => (active = normals)} />
   </div>
   {#each GAME_MAPS as game}
